@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 // Copyright 2026 the lofree-flow2-vial authors
 // Stock keymap, read from the firmware's own table (0x0800E130).
-// Keys for parts this build doesn't drive yet (touch bar, swapping F keys and media keys) are XXXXXXX.
+// A plain keymap: the keys that turn the touch bar on or off and swap the F keys and media
+// keys are XXXXXXX here. The vial keymap has them.
 #include QMK_KEYBOARD_H
 
 // clang-format off

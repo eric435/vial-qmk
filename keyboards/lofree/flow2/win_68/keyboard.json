@@ -1,34 +1,12 @@
 {
     "keyboard_name": "Flow2 68 Win Vial",
-    "usb": {
-        "pid": "0x0001",
-        "device_version": "0.1.0"
-    },
     "matrix_pins": {
-        "cols": [
-            "C0",
-            "C1",
-            "C2",
-            "C3",
-            "A5",
-            "C4",
-            "C5",
-            "B0",
-            "B1",
-            "B10",
-            "B11",
-            "B12",
-            "B13",
-            "B14",
-            "B15"
-        ],
-        "rows": [
-            "A1",
-            "A2",
-            "A3",
-            "A4",
-            "C13"
-        ]
+        "cols": ["C0", "C1", "C2", "C3", "A5", "C4", "C5", "B0", "B1", "B10", "B11", "B12", "B13", "B14", "B15"],
+        "rows": ["A1", "A2", "A3", "A4", "C13"]
+    },
+    "usb": {
+        "device_version": "0.1.0",
+        "pid": "0x0001"
     },
     "layouts": {
         "LAYOUT": {

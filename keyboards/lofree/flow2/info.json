@@ -1,53 +1,46 @@
 {
     "manufacturer": "Lofree",
     "maintainer": "community",
-    "url": "https://www.lofree.co",
-    "usb": {
-        "vid": "0x388D"
-    },
-    "processor": "WB32FQ95",
-    "bootloader": "wb32-dfu",
-    "features": {
-        "bootmagic": true,
-        "extrakey": true,
-        "mousekey": true,
-        "nkro": true,
-        "bluetooth": true,
-        "backlight": true
-    },
     "backlight": {
-        "driver": "timer",
-        "pins": [
-            "A6",
-            "A7",
-            "C8"
-        ],
-        "levels": 4,
-        "on_state": 1,
         "breathing": true,
-        "breathing_period": 6
-    },
-    "indicators": {
-        "caps_lock": "B8",
-        "num_lock": "C9",
-        "on_state": 1
+        "driver": "timer",
+        "levels": 4,
+        "pins": ["A6", "A7", "C8"]
     },
     "bluetooth": {
         "driver": "custom"
     },
-    "debounce": 5,
+    "bootloader": "wb32-dfu",
     "build": {
         "debounce_type": "asym_eager_defer_pk"
     },
+    "debounce": 5,
+    "diode_direction": "ROW2COL",
     "dynamic_keymap": {
         "layer_count": 6
     },
     "eeprom": {
         "driver": "wear_leveling",
         "wear_leveling": {
-            "driver": "spi_flash",
-            "backing_size": 8192
+            "backing_size": 8192,
+            "driver": "spi_flash"
         }
     },
-    "diode_direction": "ROW2COL"
+    "features": {
+        "backlight": true,
+        "bluetooth": true,
+        "bootmagic": true,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true
+    },
+    "indicators": {
+        "caps_lock": "B8",
+        "num_lock": "C9"
+    },
+    "processor": "WB32FQ95",
+    "url": "https://www.lofree.co",
+    "usb": {
+        "vid": "0x388D"
+    }
 }
