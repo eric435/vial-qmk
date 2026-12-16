@@ -2,7 +2,7 @@
 
 *A low-profile wireless keyboard with a touch bar. An unofficial community port, not affiliated with Lofree.*
 
-* Keyboard Maintainer: community
+* Keyboard Maintainer: [eric435](https://github.com/eric435)
 * Hardware Supported: Lofree Flow 2 with the WB32FQ95 MCU, in the variants below
 * Hardware Availability: [lofree.co](https://www.lofree.co)
 

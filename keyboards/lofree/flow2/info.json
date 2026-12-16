@@ -1,6 +1,6 @@
 {
     "manufacturer": "Lofree",
-    "maintainer": "community",
+    "maintainer": "eric435",
     "backlight": {
         "breathing": true,
         "driver": "timer",
