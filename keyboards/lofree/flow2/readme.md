@@ -23,7 +23,7 @@ See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_to
 
 **Don't use `make ...:flash` or `qmk flash`.** The keyboard has no reset button, and the bootloader can only be reached through the running firmware. An image for the wrong variant can leave it with no way back short of a debug probe. `:flash` neither backs up the stock firmware nor checks the board.
 
-Use `flow2.py` from the [lofree-flow2-vial](https://github.com/eric435/lofree-flow2-vial) repository instead, and follow its [flashing guide](https://github.com/eric435/lofree-flow2-vial/blob/main/docs/FLASHING.md). It backs up the stock firmware, refuses an image for another board, and reads back every write before it restarts the keyboard. It needs images padded to whole 256-byte pages, which that repository's `build.sh` makes which that repository's `build.sh` makes and a plain `make` does not. The tested `mac_100` image is in its [releases](https://github.com/eric435/lofree-flow2-vial/releases).
+Use `flow2.py` from the [lofree-flow2-vial](https://github.com/eric435/lofree-flow2-vial) repository instead, and follow its [flashing guide](https://github.com/eric435/lofree-flow2-vial/blob/main/docs/FLASHING.md). It backs up the stock firmware, refuses an image for another board, and reads back every write before it restarts the keyboard. It needs images padded to whole 256-byte pages, which that repository's `build.sh` makes and a plain `make` does not. The tested `mac_100` image is in its [releases](https://github.com/eric435/lofree-flow2-vial/releases).
 
 If a write is interrupted, leave the cable in and the slider alone, and write again.
 
