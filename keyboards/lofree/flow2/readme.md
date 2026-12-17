@@ -13,6 +13,8 @@
 | `win_84` | 84 keys, Windows layout | `388d:0002` | Builds; never run on a keyboard |
 | `win_68` | 68 keys, Windows layout | `388d:0001` | Builds; never run on a keyboard |
 
+**Testers are welcome**, for every Flow 2: follow the [testing guide](https://github.com/eric435/lofree-flow2-vial/blob/main/docs/TESTING.md). Its first stage only reads the keyboard. Report results and problems in the [lofree-flow2-vial issues](https://github.com/eric435/lofree-flow2-vial/issues/new/choose); this fork doesn't take issues.
+
 Make example for this keyboard (after setting up your build environment):
 
     make lofree/flow2/mac_100:vial
@@ -39,6 +41,7 @@ Leave the bootloader without flashing: `wb32-dfu-updater_cli --reset`
 
 ## Notes
 
+* This folder is a copy. The source is developed in [lofree-flow2-vial](https://github.com/eric435/lofree-flow2-vial), so make changes there first.
 * Vial works over the cable only.
 * Vial resets the saved keymap after every new build. Save the layout in Vial before flashing.
 * The `docs/*.md` and `tools/` files that comments in the source mention are in the [lofree-flow2-vial](https://github.com/eric435/lofree-flow2-vial) repository.
